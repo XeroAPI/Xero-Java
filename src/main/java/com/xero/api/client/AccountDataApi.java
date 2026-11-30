@@ -45,7 +45,7 @@ public class AccountDataApi {
   private ApiClient apiClient;
   private static AccountDataApi instance = null;
   private String userAgent = "Default";
-  private String version = "18.5.0";
+  private String version = "18.5.1";
   static final Logger logger = LoggerFactory.getLogger(AccountDataApi.class);
 
   /** AccountDataApi */
