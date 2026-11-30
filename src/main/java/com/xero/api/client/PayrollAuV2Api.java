@@ -49,7 +49,7 @@ public class PayrollAuV2Api {
   private ApiClient apiClient;
   private static PayrollAuV2Api instance = null;
   private String userAgent = "Default";
-  private String version = "18.5.0";
+  private String version = "18.5.1";
   static final Logger logger = LoggerFactory.getLogger(PayrollAuV2Api.class);
 
   /** PayrollAuV2Api */
