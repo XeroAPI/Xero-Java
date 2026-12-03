@@ -1609,7 +1609,7 @@ public class Organisation {
 
   /**
    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,
-   * PREMIUM)
+   * PREMIUM). This set may grow over time; treat unrecognised values as valid.
    *
    * @param propertyClass String
    * @return Organisation
@@ -1621,17 +1621,17 @@ public class Organisation {
 
   /**
    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,
-   * PREMIUM)
+   * PREMIUM). This set may grow over time; treat unrecognised values as valid.
    *
    * @return propertyClass
    */
   @ApiModelProperty(
       value =
           "Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,"
-              + " PREMIUM)")
+              + " PREMIUM). This set may grow over time; treat unrecognised values as valid.")
   /**
    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,
-   * PREMIUM)
+   * PREMIUM). This set may grow over time; treat unrecognised values as valid.
    *
    * @return propertyClass String
    */
@@ -1641,7 +1641,7 @@ public class Organisation {
 
   /**
    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,
-   * PREMIUM)
+   * PREMIUM). This set may grow over time; treat unrecognised values as valid.
    *
    * @param propertyClass String
    */
