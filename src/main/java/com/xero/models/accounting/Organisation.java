@@ -553,124 +553,8 @@ public class Organisation {
   @JsonProperty("ShortCode")
   private String shortCode;
 
-  /**
-   * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,
-   * PREMIUM)
-   */
-  public enum PropertyClassEnum {
-    /** DEMO */
-    DEMO("DEMO"),
-
-    /** TRIAL */
-    TRIAL("TRIAL"),
-
-    /** STARTER */
-    STARTER("STARTER"),
-
-    /** STANDARD */
-    STANDARD("STANDARD"),
-
-    /** PREMIUM */
-    PREMIUM("PREMIUM"),
-
-    /** PREMIUM_20 */
-    PREMIUM_20("PREMIUM_20"),
-
-    /** PREMIUM_50 */
-    PREMIUM_50("PREMIUM_50"),
-
-    /** PREMIUM_100 */
-    PREMIUM_100("PREMIUM_100"),
-
-    /** LEDGER */
-    LEDGER("LEDGER"),
-
-    /** GST_CASHBOOK */
-    GST_CASHBOOK("GST_CASHBOOK"),
-
-    /** NON_GST_CASHBOOK */
-    NON_GST_CASHBOOK("NON_GST_CASHBOOK"),
-
-    /** ULTIMATE */
-    ULTIMATE("ULTIMATE"),
-
-    /** LITE */
-    LITE("LITE"),
-
-    /** ULTIMATE_10 */
-    ULTIMATE_10("ULTIMATE_10"),
-
-    /** ULTIMATE_20 */
-    ULTIMATE_20("ULTIMATE_20"),
-
-    /** ULTIMATE_50 */
-    ULTIMATE_50("ULTIMATE_50"),
-
-    /** ULTIMATE_100 */
-    ULTIMATE_100("ULTIMATE_100"),
-
-    /** IGNITE */
-    IGNITE("IGNITE"),
-
-    /** GROW */
-    GROW("GROW"),
-
-    /** COMPREHENSIVE */
-    COMPREHENSIVE("COMPREHENSIVE"),
-
-    /** SIMPLE */
-    SIMPLE("SIMPLE"),
-
-    /** BASICLITE */
-    BASICLITE("BASICLITE"),
-
-    /** ULTRA */
-    ULTRA("ULTRA");
-
-    private String value;
-
-    PropertyClassEnum(String value) {
-      this.value = value;
-    }
-
-    /**
-     * getValue
-     *
-     * @return String value
-     */
-    @JsonValue
-    public String getValue() {
-      return value;
-    }
-
-    /**
-     * toString
-     *
-     * @return String value
-     */
-    @Override
-    public String toString() {
-      return String.valueOf(value);
-    }
-
-    /**
-     * fromValue
-     *
-     * @param value String
-     */
-    @JsonCreator
-    public static PropertyClassEnum fromValue(String value) {
-      for (PropertyClassEnum b : PropertyClassEnum.values()) {
-        if (b.value.equals(value)) {
-          return b;
-        }
-      }
-      throw new IllegalArgumentException("Unexpected value '" + value + "'");
-    }
-  }
-
   @JsonProperty("Class")
-  private PropertyClassEnum propertyClass;
+  private String propertyClass;
 
   /**
    * BUSINESS or PARTNER. Partner edition organisations are sold exclusively through accounting
@@ -1727,10 +1611,10 @@ public class Organisation {
    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,
    * PREMIUM)
    *
-   * @param propertyClass PropertyClassEnum
+   * @param propertyClass String
    * @return Organisation
    */
-  public Organisation propertyClass(PropertyClassEnum propertyClass) {
+  public Organisation propertyClass(String propertyClass) {
     this.propertyClass = propertyClass;
     return this;
   }
@@ -1749,9 +1633,9 @@ public class Organisation {
    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,
    * PREMIUM)
    *
-   * @return propertyClass PropertyClassEnum
+   * @return propertyClass String
    */
-  public PropertyClassEnum getPropertyClass() {
+  public String getPropertyClass() {
     return propertyClass;
   }
 
@@ -1759,9 +1643,9 @@ public class Organisation {
    * Organisation Classes describe which plan the Xero organisation is on (e.g. DEMO, TRIAL,
    * PREMIUM)
    *
-   * @param propertyClass PropertyClassEnum
+   * @param propertyClass String
    */
-  public void setPropertyClass(PropertyClassEnum propertyClass) {
+  public void setPropertyClass(String propertyClass) {
     this.propertyClass = propertyClass;
   }
 
